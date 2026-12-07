@@ -16,9 +16,8 @@ def test_temperature() -> None:
     print("Input data is 'abc'")
     try:
         print(f"Temperature is now {input_temperature('abc')}°C")
-    except ValueError:
-        print("Caught input_temperature error: "
-              "invalid literal for int() with base 10 'abc'")
+    except ValueError as error:
+        print(f"Caught input_temperature error: {error}")
 
 
 if __name__ == "__main__":
