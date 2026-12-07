@@ -1,29 +1,24 @@
 #!/usr/bin/env python3
 
 def garden_operations(operation_number: int) -> None:
-    result: float = 0
     if operation_number == 0:
         int("abc")
 
     elif operation_number == 1:
-        result = 10 / 0
+        print(10 / 0)
 
     elif operation_number == 2:
         open("/non/existent/file")
 
     elif operation_number == 3:
-        result = "temperature: " + 25
-
-    else:
-        result += 0
-        return
+        print("temperature: " + 25)
 
 
 def test_error_types() -> None:
     print("=== Garden Error Types Demo ===")
 
-    for operation_number in range(5):
-        print(f"Testing operation {operation_number}")
+    for operation_number in (0, 1, 2, 3, 4):
+        print(f"Testing operation {operation_number}...")
 
         try:
             garden_operations(operation_number)
